@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GuardianAI Local Digital Identity Protection">
+    <title>GuardianAI | Digital Identity Protection</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/app.js" defer></script>
+    <script src="/static/evidence.js" defer></script>
+    <script src="/static/watermark.js" defer></script>
+    <script src="/static/video.js" defer></script>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">G</div>
+            <div>
+                <h1>GuardianAI</h1>
+                <p>Digital Identity Protection</p>
+            </div>
+        </div>
+
+        <nav class="navigation" aria-label="Main navigation">
+
+            <p class="nav-heading">WORKSPACE</p>
+
+            <button class="nav-item active" data-page="overview">
+                Overview
+            </button>
+
+            <button class="nav-item" data-page="register">
+                Register Asset
+            </button>
+
+            <button class="nav-item" data-page="detect">
+                Detect Image
+            </button>
+
+            <button class="nav-item" data-page="assets">
+                Asset Vault
+            </button>
+
+            <button class="nav-item" data-page="reports">
+                Evidence &amp; Reports
+            </button>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <span class="status-dot"></span>
+            Local Workspace
+            <p>GuardianAI - Hybrid AI MVP</p>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h2 id="page-title">Overview</h2>
+                <p>Personal Digital Identity Protection</p>
+            </div>
+
+            <div class="system-status" id="system-status" role="status">
+                Checking backend...
+            </div>
+
+        </header>
+
+        <!-- OVERVIEW -->
+
+        <section id="overview" class="page active">
+
+            <div class="hero">
+
+                <p class="eyebrow">
+                    GUARDIANAI HYBRID PROTECTION SYSTEM
+                </p>
+
+                <h2>Protect your digital identity.</h2>
+
+                <p>
+                    Register digital assets, detect potential image copies
+                    and evaluate matching evidence using cryptographic,
+                    perceptual, geometric and neural algorithms.
+                </p>
+
+                <button class="primary-button" data-page="register">
+                    Register an Asset
+                </button>
+
+                <button class="secondary-button" data-page="detect">
+                    Scan an Image
+                </button>
+
+            </div>
+
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <p>Registered Assets</p>
+                    <h3 id="asset-count">--</h3>
+                    <small>Live asset database</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Neural Indexed Assets</p>
+                    <h3 id="indexed-count">--</h3>
+                    <small>Stored neural fingerprints</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Neural Coverage</p>
+                    <h3 id="coverage-count">--</h3>
+                    <small>Percentage of indexed assets</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Neural AI Engine</p>
+                    <h3 id="neural-status">Checking</h3>
+                    <small id="neural-status-detail">
+                        Checking configuration
+                    </small>
+                </article>
+
+            </div>
+
+            <div class="dashboard-grid">
+
+                <article class="panel">
+
+                    <h3>Neural Intelligence</h3>
+
+                    <div id="ai-details" class="result-grid" role="status">
+                        Loading AI configuration...
+                    </div>
+
+                    <br>
+
+                    <p>Neural Indexing Coverage</p>
+
+                    <div class="progress-track">
+                        <div
+                            id="neural-progress"
+                            class="progress-fill hybrid"
+                            style="width: 0%">
+                        </div>
+                    </div>
+
+                    <p id="coverage-description">
+                        Checking registered assets...
+                    </p>
+
+                    <button
+                        id="refresh-ai"
+                        class="secondary-button"
+                        type="button">
+                        Refresh AI Status
+                    </button>
+
+                    <button
+                        id="check-gpu"
+                        class="secondary-button"
+                        type="button">
+                        Check GPU
+                    </button>
+
+                    <div id="gpu-result" role="status"></div>
+
+                </article>
+
+                <article class="panel">
+
+                    <h3>Detection Engines</h3>
+
+                    <ul class="engine-list">
+                        <li>SHA-256 Fingerprinting</li>
+                        <li>Perceptual Hashing</li>
+                        <li>Difference Hashing</li>
+                        <li>SIFT Feature Matching</li>
+                        <li>RANSAC Verification</li>
+                        <li>Risk Assessment v2.0</li>
+                        <li id="neural-engine-label">
+                            SSCD Neural Engine - Checking
+                        </li>
+                    </ul>
+
+                </article>
+
+                <article class="panel">
+
+                    <h3>Historical Detection Benchmark</h3>
+
+                    <p>Perceptual Hashing</p>
+
+                    <div class="progress-track">
+                        <div class="progress-fill baseline"></div>
+                    </div>
+
+                    <p>66.67% - 6 of 9 images</p>
+
+                    <p>Traditional Hybrid Detection</p>
+
+                    <div class="progress-track">
+                        <div class="progress-fill hybrid"></div>
+                    </div>
+
+                    <p>100% - 9 of 9 images</p>
+
+                    <small>
+                        Historical controlled tests using a previous
+                        dataset. Not general detection accuracy.
+                        Neural accuracy has not yet been validated.
+                    </small>
+
+                </article>
+
+                <article class="panel">
+
+                    <h3>Privacy and Safety</h3>
+
+                    <ul class="engine-list">
+                        <li>Local-first image processing</li>
+                        <li>Optional neural indexing</li>
+                        <li>Original file integrity verification</li>
+                        <li>Human review of matching evidence</li>
+                        <li>No automatic complaints</li>
+                        <li>Development build - local use only</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- REGISTER ASSET -->
+
+        <section id="register" class="page" hidden>
+
+            <article class="panel">
+
+                <h2>Register Digital Asset</h2>
+
+                <p>
+                    Register an image that you own or have permission
+                    to process.
+                </p>
+
+                <form id="register-form">
+
+                    <div class="upload-zone">
+
+                        <label for="register-file">
+                            Select Original Image
+                        </label>
+
+                        <input
+                            type="file"
+                            id="register-file"
+                            accept=".jpg,.jpeg,.png,.webp,.bmp,.tiff,.tif"
+                            required>
+
+                        <p>
+                            JPEG, PNG, WEBP, BMP or TIFF.
+                            Maximum 15 MiB.
+                        </p>
+
+                        <img
+                            id="register-preview"
+                            class="image-preview"
+                            alt="Original image preview"
+                            hidden>
+
+                    </div>
+
+                    <label class="consent">
+
+                        <input
+                            type="checkbox"
+                            id="ownership-consent"
+                            required>
+
+                        I own this image or have permission to register it.
+
+                    </label>
+
+                    <label class="consent">
+
+                        <input
+                            type="checkbox"
+                            id="neural-consent"
+                            disabled>
+
+                        Generate and store a neural fingerprint for this image.
+
+                    </label>
+
+                    <p id="neural-consent-message" role="status">
+                        Checking neural indexing availability...
+                    </p>
+
+                    <br>
+
+                    <button
+                        type="submit"
+                        id="register-button"
+                        class="primary-button">
+
+                        Generate Digital DNA
+
+                    </button>
+
+                </form>
+
+                <div
+                    id="register-result"
+                    class="result-panel"
+                    role="status"
+                    hidden>
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- DETECT IMAGE -->
+
+        <section id="detect" class="page" hidden>
+
+            <article class="panel">
+
+                <h2>Hybrid Image Copy Detection</h2>
+
+                <p>
+                    Compare an authorized candidate image against
+                    registered digital assets.
+                </p>
+
+                <p id="detect-ai-message">
+                    Neural availability is being checked.
+                </p>
+
+                <form id="detect-form">
+
+                    <div class="upload-zone">
+
+                        <label for="detect-file">
+                            Select Candidate Image
+                        </label>
+
+                        <input
+                            type="file"
+                            id="detect-file"
+                            accept=".jpg,.jpeg,.png,.webp,.bmp,.tiff,.tif"
+                            required>
+
+                        <p>Maximum file size: 15 MiB</p>
+
+                        <img
+                            id="detect-preview"
+                            class="image-preview"
+                            alt="Candidate image preview"
+                            hidden>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        id="detect-button"
+                        class="primary-button">
+
+                        Analyze Image
+
+                    </button>
+
+                </form>
+
+                <div
+                    id="detect-result"
+                    class="result-panel"
+                    role="status"
+                    hidden>
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- ASSET VAULT -->
+
+        <section id="assets" class="page" hidden>
+
+            <article class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h2>Registered Asset Vault</h2>
+                        <p>View registered digital fingerprints.</p>
+                    </div>
+
+                    <button
+                        id="refresh-assets"
+                        class="secondary-button">
+
+                        Refresh
+
+                    </button>
+
+                </div>
+
+                <div id="assets-container" role="status">
+                    Loading registered assets...
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- REPORTS -->
+
+        <section id="reports" class="page" hidden>
+
+            <article class="panel">
+
+                <h2>Evidence &amp; Reports</h2>
+
+                <div class="empty-state">
+
+                    <h3>Evidence Management</h3>
+
+                    <p>
+                        Evidence preservation and downloadable PDF
+                        reports are under development.
+                    </p>
+
+                    <span class="pending-label">
+                        Under Development
+                    </span>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <footer class="main-footer">
+
+            <p>
+                GuardianAI - Local-first digital identity protection.
+            </p>
+
+            <small>
+                Matching evidence does not establish ownership,
+                unauthorized use or malicious intent.
+            </small>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>

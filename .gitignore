@@ -1,0 +1,92 @@
+
+# GuardianAI - Git Ignore Configuration
+
+# Virtual environments
+.venv/
+.venv-ai/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# AI model weights
+models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+
+# Private application data
+storage/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Test photographs and reports
+tests/test_images/
+tests/negative_images/
+tests/new_test_images/
+tests/reports/
+
+# Personal images
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tiff
+*.tif
+*.gif
+*.heic
+
+# Video and audio
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Evidence and generated reports
+evidence/
+reports/
+uploads/
+*.pdf
+
+# Credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+*.pem
+*.key
+*.pfx
+
+# Backup and temporary files
+*.bak
+*.backup
+*.tmp
+*.log
+logs/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
